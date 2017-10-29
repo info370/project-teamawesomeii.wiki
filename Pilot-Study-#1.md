@@ -18,10 +18,9 @@
 5. Record the time it takes for users to complete assignment
 
 **Results:**
- 
-                    User 1              User 2
-Story 1 Time    14 mins 45 sec      20 mins 50 sec
-Story 2 Time    17 mins 38 sec      13 mins 25 sec
+User 1 - Story 1: 14 mins 45 sec, Story 2: 20 mins 50 sec
+
+User 2 - Story 1: 17 mins 38 sec, Story 2: 13 mins 25 sec
 
 Beverages Consumed and type of beverage
 - 1 Beer of Kona Longboard, 3 Shots of Bacardi White 
