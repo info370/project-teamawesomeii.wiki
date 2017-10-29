@@ -9,6 +9,7 @@
 4. Does the academic subject each user is studying have an effect on which OS is more useful?
 5. An assumption we are making is that people are honest when reporting their grades.
 
+
 **Pilot Study**
 
 We were unable to find any existing data relating OS type and academic performance, so we decided to create a quick survey. Questions we included:
