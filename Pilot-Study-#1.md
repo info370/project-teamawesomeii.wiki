@@ -1,15 +1,15 @@
-**The Ballmer Peak**
+## **The Ballmer Peak**
 
-**Research Question:** How does alcohol affect your test-taking or assignment abilities? 
+# **Research Question:** How does alcohol affect your test-taking or assignment abilities? 
 
-**Uncertainties/Assumptions:** 
+## **Uncertainties/Assumptions:** 
 1. Are people willing to give out their GPA? 
 2. Will our data be skewed by people lying about their grades or drinking habits?
 3. What if there is no relation?
 4. We are assuming that alcohol will have the same effect on everyone.
 5. We are assuming observing our subjects will not have an effect on how they perform during the test.
 
-**Pilot Study Procedure:**
+## **Pilot Study Procedure:**
 
 1. Administer the first story to the users (make them do the “Tell a Story” for the Social Networks Row)
 2. Record the time it takes for users to complete assignment
@@ -17,7 +17,7 @@
 4. Administer the second story to the users (make them do the “Tell a Story” for the Social Systems Row)
 5. Record the time it takes for users to complete assignment
 
-**Results:**
+## **Results:**
 
 User 1 - Story 1: 14 mins 45 sec, Story 2: 20 mins 50 sec
 
