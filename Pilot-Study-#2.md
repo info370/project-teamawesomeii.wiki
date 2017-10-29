@@ -17,3 +17,5 @@ We were unable to find any existing data relating OS type and academic performan
 * What operating system do you primarily use?
 * How many hours a week do you spend studying/doing homework?
 * What is your GPA?
+
+We saved the survey responses as a .csv file, then used R to do some analysis on the data we collected.
