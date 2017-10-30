@@ -36,7 +36,7 @@ Story 2 Observations
 
 ## Analysis:
 
-	From this study, we were able to see that alcohol does have an effect on performance and quality of work. In doing the study we were able to see that both students had significant changes in their ability to do their work. One student, we see, took longer when drunk while the other did the assignment in a significantly less amount of time. We believe this to be an indication that alcohol has a differing impact on students. 
+From this study, we were able to see that alcohol does have an effect on performance and quality of work. In doing the study we were able to see that both students had significant changes in their ability to do their work. One student, we see, took longer when drunk while the other did the assignment in a significantly less amount of time. We believe this to be an indication that alcohol has a differing impact on students. 
 
 User 1 Content: (Screen shots available but cannot be posted)
 Reading both of these responses, the alcohol did not seem to affect the content being written too drastically, as there were no spelling errors or egregious grammar errors, however, it was a little bit shorter compared to his first story, which he wrote sober.
