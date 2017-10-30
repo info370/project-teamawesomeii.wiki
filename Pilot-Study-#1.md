@@ -34,7 +34,7 @@ Story 1 Observations
 Story 2 Observations
 	Much more talkative, easily distracted, started dancing randomly, bursts of not being able to focus, participant 2 finished and then participant 1 asked for help
 
-![Task Completion by Sobriety](./img/TaskCompletion.png)
+![Task Completion by Sobriety](./TaskCompletionSobriety.png)
 
 ## Analysis:
 
