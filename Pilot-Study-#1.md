@@ -34,7 +34,8 @@ Story 1 Observations
 Story 2 Observations
 	Much more talkative, easily distracted, started dancing randomly, bursts of not being able to focus, participant 2 finished and then participant 1 asked for help
 
-Analysis:
+## Analysis:
+
 	From this study, we were able to see that alcohol does have an effect on performance and quality of work. In doing the study we were able to see that both students had significant changes in their ability to do their work. One student, we see, took longer when drunk while the other did the assignment in a significantly less amount of time. We believe this to be an indication that alcohol has a differing impact on students. 
 
 User 1 Content: (Screen shots available but cannot be posted)
