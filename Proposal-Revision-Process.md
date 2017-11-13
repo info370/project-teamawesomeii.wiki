@@ -31,8 +31,7 @@ TEAM V2:
 ES3:
 
 - where is the data coming from
-
-risks are too big
+- risks are too big
 
 CUPS:
 
