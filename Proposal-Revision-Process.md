@@ -13,6 +13,7 @@ JAAKT:
 - where are we getting data from?
 - define the types of tasks
 - find multiple datasets
+- Look at control studies on participants performing better after repeating tasks regardless of other conditions
 
 DATA SEYANCE:
 
@@ -27,7 +28,8 @@ TEAM V2:
 - define what tasks we are informing about
 - specify datasets
 - define ballmers peak and BAC
-- clearly state we dont encourage underage
+- Biased towards drinking alcohol
+- clearly state we dont encourage underage drinking
 
 
 ES3:
@@ -37,6 +39,7 @@ ES3:
 
 CUPS:
 
+- Do research on drunk users vs sober users in general.
 - what dataset
 
 FRAGILE FAMILIES:
@@ -51,8 +54,17 @@ FRAGILE FAMILIES:
 
 One common critique from every group that we received is that we need to define our datasets. We agree with this critique as defining the dataset is perhaps the most important part of this project, as the data gives us the information we need to decide if our initial claim can be backed up or not. We have had some difficulty finding data sets that compare BAC levels to cognitive ability or task completion. We will continue searching for relevant datasets, however, if we are unable to find one that is useful, we will either have to collect data ourselves by conducting a study, or we will have to adjust our research question to fit a dataset that we find online.
 
-Another common critique from our peers is that we need to define the terms in our description portion of the project proposal, such as "Ballmer's Peak". We are looking at the project proposal myopically and assume that our audience is educated in this topic and know what all the vocabulary that we used means, but we have to make the assumption that our readers have no prior knowledge on the issue, so we need to make sure we clearly define any term that is heavily spoken of in this proposal.
+Another common critique from our peers is that we need to define the terms in our description portion of the project proposal, such as; "Ballmer's Peak", quality of performance and how we would distinguish fun tasks from work tasks. We are looking at the project proposal myopically and assume that our audience is educated in this topic and know what all the vocabulary that we used means, but we have to make the assumption that our readers have no prior knowledge on the issue, so we need to make sure we clearly define any term that is heavily spoken of in this proposal.
 
 A third critique we have to take into account and put into our project proposal is not from the peer groups, but rather from Greg, in that we have to make it clear why we are tackling the affects of alcohol while doing tasks, and more specifically, state what type of alcohol being consumed when doing the task because different types of alcohol will affect you in different ways because they have other chemicals outside of the alcohol which would affect the human brain, such as sugar. No matter what data we use, we will have to make sure that we control for the various variables, so that we can be sure of the effects of alcohol itself.
 
 The Fragile Families group suggested we put hard deadlines on each one of the steps in our project so that we have a clear timeline. We will be sure to outline the different parts of the project that we need to complete to make sure that we have a clear plan and so we can stay on track.
+
+# Reflection
+---
+
+We agreed with the critiques that recommended further clarification on the terms and concepts we are using in our study and had an easy time deciding to incorporate that feedback into our proposal. We already recognized that this would be important when we wrote our original proposal and thought that we were able to draw attention to the most important parts. After receiving feedback, we revisited our proposal and realized that even if we were able to identify most of the important details, we didn't do a great job of describing how all these different details fit into our research topic as a whole. 
+
+We agreed with critiques that recommend including more details relevant to our data and research, but we were unable to incorporate all of this feedback into our revised proposal at this time. We've recognized that the level of detail we are able to speak to in our recommendations will very much depend on what data we are able to find in the coming week(s). Some peers recommended that we be looking at control studies that might be able to give a baseline on some of the factors we are interested in. This was not something we really considered in our first proposal, now we recognize that the data we find might not be accounting for all the relevant factors we've identified, so we plan to be looking at some more general studies in addition to topic specific studies. 
+
+We also received some recommendations about exploring different factors that could be relevant to our decision context. They were all ideas that we did not originally consider, but we agreed that each of these new factors could be relevant to our decision context and should be considered to some extent. In terms of incorporating this feedback, we think that these new ideas should only be represented in our revised proposal if our chosen data sets can provide insight on these topics. We still think that they are important considerations though, so even if they are not represented in our revised proposal, we intend to incorporate this feedback into the final discussion of our results.
