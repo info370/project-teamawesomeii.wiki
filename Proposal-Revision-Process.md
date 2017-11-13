@@ -17,6 +17,7 @@ JAAKT:
 
 DATA SEYANCE:
 
+- Ambiguous project description details
 - Define "Ballmers Peak"
 - Clearly define approach to data collection
 - Say how we will tackle our group shortcomings
