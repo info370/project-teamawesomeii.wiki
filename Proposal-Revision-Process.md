@@ -4,48 +4,48 @@
 
 DATA PLUS:
 
-- credibility of data
-- how do we define productivity
+- Credibility of data
+- How do we define productivity
 - Suggestion: do a memory test
 
 JAAKT:
 
-- where are we getting data from?
-- define the types of tasks
-- find multiple datasets
+- Where are we getting data from?
+- Define the types of tasks
+- Find multiple datasets
 - Look at control studies on participants performing better after repeating tasks regardless of other conditions
 
 DATA SEYANCE:
 
 - Define "Ballmers Peak"
-- clearly define approach to data collection
-- say how we will tackle our group shortcomings
-- more clear milestones
-- what happens if we cant find data?
+- Clearly define approach to data collection
+- Say how we will tackle our group shortcomings
+- More clear milestones
+- What happens if we cant find data?
 
 TEAM V2:
 
-- define what tasks we are informing about
-- specify datasets
-- define ballmers peak and BAC
+- Define what tasks we are informing about
+- Specify datasets
+- Define ballmers peak and BAC
 - Biased towards drinking alcohol
-- clearly state we dont encourage underage drinking
+- Clearly state we dont encourage underage drinking
 
 
 ES3:
 
-- where is the data coming from
-- risks are too big
+- Where is the data coming from
+- Risks are too big
 
 CUPS:
 
 - Do research on drunk users vs sober users in general.
-- what dataset
+- What dataset
 
 FRAGILE FAMILIES:
-- define datasets
-- use multiple datasets
-- put hard deadlines in logistics section
+- Define datasets
+- Use multiple datasets
+- Put hard deadlines in logistics section
 
 # Part 2
 --- 
