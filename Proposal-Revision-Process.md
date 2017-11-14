@@ -50,8 +50,13 @@ FRAGILE FAMILIES:
 
 Greg:
 - Look at other relevant factors such as other nutritive substances like sugar and such
+- More specific decision context: Homework vs. class vs. tests and such
+- correlation vs causation is an important consideration for drinking motivation
 
 Benji:
+- Who exactly are stakeholders: consumers or administrative officials?
+- What performance metric will be optimized
+- Get in touch with colleague Alex for drunk, mobile task completion study
 
 # Part 2
 --- 
