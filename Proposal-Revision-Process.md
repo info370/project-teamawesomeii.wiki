@@ -58,12 +58,16 @@ Benji:
 - What performance metric will be optimized
 - Get in touch with colleague Alex for drunk, mobile task completion study
 
+General feedback
+
 # Part 2
 --- 
 
 **How we will integrate feedback:**
 
 One common critique from every group that we received is that we need to define our datasets. We agree with this critique as defining the dataset is perhaps the most important part of this project, as the data gives us the information we need to decide if our initial claim can be backed up or not. We have had some difficulty finding data sets that compare BAC levels to cognitive ability or task completion. We will continue searching for relevant datasets, however, if we are unable to find one that is useful, we will either have to collect data ourselves by conducting a study, or we will have to adjust our research question to fit a dataset that we find online.
+
+We are planning to change our research topic to cover a broader and more easily answered decision context, which is generally what days of the week and how frequently should students drink such that they get higher final grades.
 
 Another common critique from our peers is that we need to define the terms in our description portion of the project proposal, such as; "Ballmer's Peak", quality of performance and how we would distinguish fun tasks from work tasks. We are looking at the project proposal myopically and assume that our audience is educated in this topic and know what all the vocabulary that we used means, but we have to make the assumption that our readers have no prior knowledge on the issue, so we need to make sure we clearly define any term that is heavily spoken of in this proposal.
 
