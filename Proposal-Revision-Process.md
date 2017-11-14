@@ -58,7 +58,17 @@ Benji:
 - What performance metric will be optimized
 - Get in touch with colleague Alex for drunk, mobile task completion study
 
-General feedback
+**Summary of critiques:**
+- Where will be getting our data from and how will we know it is credible?
+- Must define terms (e.g. Ballmer's peak, BAC, productivity/performance) and details of the study
+- Don't encourage underage drinking
+- How will we handle shortcomings and risks?
+- Suggestions: do memory test, look at control studies, use multiple datasets
+- Define clear milestones and deadlines
+- Consider other relevant factors
+- Define more specific decision context
+- Consider stakeholders
+
 
 # Part 2
 --- 
