@@ -48,6 +48,11 @@ FRAGILE FAMILIES:
 - Use multiple datasets
 - Put hard deadlines in logistics section
 
+Greg:
+- Look at other relevant factors such as other nutritive substances like sugar and such
+
+Benji:
+
 # Part 2
 --- 
 
