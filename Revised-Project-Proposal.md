@@ -1,6 +1,6 @@
 # In Progress
 
-#Technical Description
+# Technical Description
 
 Our final project, with our accompanying data will be produced in a web page built with KnitR. We feel that this presentation style will be the most effective in presenting our information to others. With its extremely customizable and aesthetically pleasing interface, a web page built with KnitR will serve us well.
 
