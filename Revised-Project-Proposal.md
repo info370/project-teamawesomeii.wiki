@@ -1,4 +1,11 @@
-# In Progress
+# Project Description
+
+The goal of our study is to help college students make informed decisions about how frequently to drink over the course of a school term. We’ve found that alcohol is usually perceived as something that hinders performance, like while driving or using heavy machinery, but at the same time there is the notion of the Ballmer Peak where a few drinks in moderation can improve performance during tasks like writing code. Similarly, there are also mixed opinions about whether drinking alcohol influences sober behavior for better or for worse; like if someone wakes up with a hangover, or another wakes up feeling energized after having fun or de-stressing. Based on our recommendations, students can make decisions about their drinking habits, such that they perform better in school. Some possible decisions we've identified include: only drinking on weekends, setting a limit on how much or how often to drink over a period of time, choosing what drinks to have regularly or even setting a required amount of drinking each time period.
+
+To answer this question, we will be analyzing other research related to task completion and intoxication. We’ve identified tasks for fun and tasks that are necessary or work related as an important distinction to be considered before deciding to drink. Other important factors that we want to explore are the questions of how much alcohol should be consumed and whether drinking alcohol will affect performance consistently across different people. To answer these questions, we will be looking for studies that data relevant to the number of drinks a person has, what type of drinks they’re having, their body weight for calculating BAC, frequency of drinking, time between drinking and doing tasks, what kind of task is being performed, task completion time and task completion quality.
+
+As data scientists, we will be trying to represent our findings in the most truthful way possible. We think that other students will be more receptive to our recommendations than official advice, because we are also students. Universities and other educational institutions should also be interested in our results as a means to promote better student performance. Educational institutions will also likely be concerned over alcohol related issues on campuses, so we must be clear that we are not advising students to participate in underage drinking or possession of alcohol when prohibited.
+
 
 # Technical Description
 
