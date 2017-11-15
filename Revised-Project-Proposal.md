@@ -24,7 +24,7 @@ As far as dividing tasks, we will all be responsible of making sure each of our 
 
 The first major risk we have is finding multiple datasets that is relevant to our topic. We already have found a couple of datasets relevant to our decision context, but a risk is that it is for a relatively small sample that are all from the same area, so we might not be able to generalize this data to the average student. In order to mitigate this risk, we would need to conduct our own study and gather our own data by running an experiment and having participants do a certain task, which we will measure their weight, alcohol consumed, time drinking, and performance time. Another potential risk we have is if someone has already conducted a study on this topic and has provided a tried and tested conclusion backed up by other scientists. Scientists have looked into alcohol studies for many years as media personnel hope to dissuade students from drinking, so scientists or other college students might have already conducted very similar studies in order to find a conclusion about the correlation between drinking and grades.  In order to mitigate the risk of repetition, we will slightly change our scope to answer a similar, yet different question to make sure that our study is novel.
 
-## Timeline
+## Project Timeline
 Deadline | Requirements
 --- | ---
 11/14 | Complete final version of project proposal
