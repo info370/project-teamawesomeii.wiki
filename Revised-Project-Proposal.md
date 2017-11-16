@@ -27,7 +27,14 @@ Our third stage involves interpreting and synthesizing data to make it relevant 
 
 Our final step is to formalize our results and publish an HTML page using knitR for our artifact. Our goal is to finish this step by December 7th, the day before it is officially due because we do not want to worry about fixing everything the day of the deadline and not put in a full effort in our revision process in order to turn in our artifact in time, and if we have trouble submitting the artifact, we can contact our instructors to help solve any lingering issues in a calm manner.
 
-As far as dividing tasks, we will all be responsible of making sure each of our milestones have been met in a timely fashion. For each step defined above and the remaining milestones, we will divide the responsibilities equally.
+As far as dividing tasks, we will all be responsible of making sure each of our milestones have been met in a timely fashion. For each step defined above and the remaining milestones we will divide the responsibilities equally, however, each person will be an expert in one area:
+
+Name | Main Responsibilities
+--- | ---
+Austin | Clean data
+Lee | Model data
+Suraj | Analyze results
+Alyssa | Formalize results
 
 The first major risk we have is finding multiple datasets that is relevant to our topic. We already have found a couple of datasets relevant to our decision context, but a risk is that it is for a relatively small sample that are all from the same area, so we might not be able to generalize this data to the average student. In order to mitigate this risk, we would need to conduct our own study and gather our own data by running an experiment and having participants do a certain task, which we will measure their weight, alcohol consumed, time drinking, and performance time. Another potential risk we have is if someone has already conducted a study on this topic and has provided a tried and tested conclusion backed up by other scientists. Scientists have looked into alcohol studies for many years as media personnel hope to dissuade students from drinking, so scientists or other college students might have already conducted very similar studies in order to find a conclusion about the correlation between drinking and grades.  In order to mitigate the risk of repetition, we will slightly change our scope to expand upon the work of others and ask different questions of the data to make sure that our study is novel.
 
