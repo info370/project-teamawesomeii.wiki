@@ -1,6 +1,3 @@
-# Meeting Notes
-
-
 ## Clarifications made in meeting
 
 * Delivery: Main artifact for primary audience (Students) another artifact for research (data scientists)
