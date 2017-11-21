@@ -1,13 +1,24 @@
-Implicitly there may be a balance of fun and GPA (focus on optimizing grades)
+# Meeting Notes
 
-"Choose your own adventure" style deliverable
-	make interesting with inducition tree
 
-general plots vs. personalized adventure
+## Clarifications made in meeting
 
-be careful with "suggestions"
-be sure to include a disclaimer
-	"This isnt 100% accurate and should not be used as a guideline or suggestion"
+
+## Project scope
+* Implicitly there may be a balance of fun and GPA (focus on optimizing grades)
+
+## Expectations of project deliverables
+* General plots give macroscopic context
+* A "choose your own adventure" type deliverable would give a more personalized experience
+  * data probably cannot be generalized to all individuals so we have to be careful about making personalized recommendations
+  * be sure to include a disclaimer such as "This isn't 100% accurate and should not be used as a guideline or suggestion"
+
+
+
+
+
+
+
 
 similar to republica study assignment
 
